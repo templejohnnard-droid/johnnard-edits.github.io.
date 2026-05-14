@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tools - Video Editor Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="particle-container" class="particle-container"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">▶</span>
+                <span class="logo-text">EVideoStudio</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="tools.html" class="nav-link active">Tools</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <nav class="bottom-nav">
+        <a href="index.html" class="bottom-link">Home</a>
+        <a href="tools.html" class="bottom-link active">Tools</a>
+        <a href="about.html" class="bottom-link">About</a>
+        <a href="contact.html" class="bottom-link">Contact</a>
+    </nav>
+
+    <section class="tools" id="tools">
+        <div class="container">
+            <h2 class="section-title">Tools I Use</h2>
+            <p class="section-subtitle">Professional software for professional results</p>
+            
+            <div class="tools-grid">
+                <div class="tool-card" data-aos="fade-up">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="40" fill="#9993FF"/>
+                            <text x="50" y="60" text-anchor="middle" fill="white" font-size="30" font-family="Arial">AE</text>
+                        </svg>
+                    </div>
+                    <h3>After Effects</h3>
+                    <p>Motion graphics and visual effects creation</p>
+                </div>
+                <div class="tool-card" data-aos="fade-up">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="40" fill="#9999FF"/>
+                            <text x="50" y="60" text-anchor="middle" fill="white" font-size="25" font-family="Arial">Pr</text>
+                        </svg>
+                    </div>
+                    <h3>Premiere Pro</h3>
+                    <p>Professional video editing and color grading</p>
+                </div>
+                <div class="tool-card" data-aos="fade-up">
+                    <div class="tool-icon">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="40" fill="#00D4AA"/>
+                            <text x="50" y="60" text-anchor="middle" fill="white" font-size="25" font-family="Arial">CC</text>
+                        </svg>
+                    </div>
+                    <h3>CapCut</h3>
+                    <p>Fast, intuitive video editing for social media</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>2026 VideoStudio. All rights reserved.</p>
+            <p>Crafted with passion and precision</p>
+        </div>
+    </footer>
+
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <h3 id="modalTitle">Video Sample</h3>
+                <video id="videoPlayer" controls preload="none" style="max-width: 100%; height: auto;">
+                    <source id="videoSource" src="" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

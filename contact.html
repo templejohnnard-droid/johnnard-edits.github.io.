@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Video Editor Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="particle-container" class="particle-container"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">▶</span>
+                <span class="logo-text">EVideoStudio</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="tools.html" class="nav-link">Tools</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <nav class="bottom-nav">
+        <a href="index.html" class="bottom-link">Home</a>
+        <a href="tools.html" class="bottom-link">Tools</a>
+        <a href="about.html" class="bottom-link">About</a>
+        <a href="contact.html" class="bottom-link active">Contact</a>
+    </nav>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Ready to bring your vision to life? Let's collaborate!</p>
+            
+            <div class="contact-content">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+
+                <div class="contact-social">
+                    <h3>Connect With Me</h3>
+                    <div class="social-links">
+                        <a href="https://www.tiktok.com/@nardstemplestore" class="social-icon" title="TikTok" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M14.5 3h3.086c.004 1.261.104 2.23.295 2.915.19.684.48 1.31.878 1.871-.35.066-.686.1-1.008.1-.941 0-1.774-.23-2.497-.69V16c0 2.988-2.414 5.402-5.402 5.402-2.99 0-5.402-2.414-5.402-5.402S7.108 10.598 10.098 10.598c.958 0 1.85.286 2.6.776V9.12c-.813-.214-1.6-.616-2.29-1.184C8.36 7.307 7.68 6.36 7.3 5.24 7.105 4.614 7.02 3.919 7.024 3.158h2.5c.01.936.115 1.636.305 2.1.19.464.507.855.95 1.177.442.32.96.48 1.553.48h.667V3z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.facebook.com/johnnard.temple" class="social-icon" title="Facebook" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M22.675 0H1.325C.593 0 0 .593 0 1.326v21.348C0 23.407.593 24 1.325 24h11.495V14.708h-3.13v-3.62h3.13V8.41c0-3.1 1.894-4.788 4.659-4.788 1.325 0 2.464.098 2.795.142v3.24l-1.918.001c-1.504 0-1.795.716-1.795 1.765v2.313h3.587l-.467 3.62h-3.12V24h6.116C23.407 24 24 23.407 24 22.674V1.326C24 .593 23.407 0 22.675 0z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>2026 VideoStudio. All rights reserved.</p>
+            <p>Crafted with passion and precision</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
